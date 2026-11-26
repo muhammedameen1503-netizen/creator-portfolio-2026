@@ -50,7 +50,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 .big i{font:italic 400 1em Newsreader,serif}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
 .cols h4{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
-.edu{border-left:3px solid var(--amber);padding-left:14px}.edu b{font:700 1.15rem "Bricolage Grotesque",sans-serif;display:block}
+.edu{border-left:3px solid var(--amber);padding-left:14px}.edu b{font:700 1.12rem "Bricolage Grotesque",sans-serif;display:block}.edu-item+.edu-item{margin-top:14px}
+.exp-wrap{margin-top:30px}.exp-wrap h4{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+.exp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.exp-item{border-left:3px solid var(--amber);padding-left:14px}
+.exp-item b{font:700 1.05rem "Bricolage Grotesque",sans-serif;display:block}
+.exp-item small{display:inline-block;margin-top:4px;font:700 .78rem "Bricolage Grotesque",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 .chips span{display:inline-block;border:1.5px solid var(--ink);border-radius:999px;padding:3px 12px;margin:0 6px 8px 0;font:500 .9rem "Bricolage Grotesque",sans-serif}
 /* tools */
 .tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:28px;margin-top:44px}
@@ -180,8 +185,16 @@ html.lock{overflow:hidden}
 <h2 class="big">About <i>me</i></h2>
 <p>I’m <b>Muhammed Ameen P.K</b>, a creator who shoots, edits and photographs. I love turning an idea into something people stop scrolling for: short films, interviews, fashion reels, and model and product photography. I handle it from start to finish, from planning and shooting to editing and delivery.</p>
 <div class="cols">
-<div class="edu"><h4>Education</h4><b>BA Multimedia</b>Degree graduate<br>2022 – 2025 batch</div>
+<div class="edu"><h4>Education</h4><div class="edu-item"><b>BA Multimedia</b>Degree graduate<br>2022 – 2025 batch</div><div class="edu-item"><b>Visual Design Program</b>Six-month program<br>Pixa Light Media Academy</div></div>
 <div class="chips"><h4>What I do</h4><span>Videography</span><span>Video editing</span><span>Short films</span><span>Reels</span><span>Model photography</span><span>Product photography</span></div>
+</div>
+<div class="exp-wrap">
+<h4>Experience</h4>
+<div class="exp-list">
+<div class="exp-item"><b>Advetree Productions</b>Videographer &amp; Editor<br><small>1 month</small></div>
+<div class="exp-item"><b>Bahis Group of Companies</b>Video Editor &amp; Videographer<br><small>6 months</small></div>
+<div class="exp-item"><b>Freelance</b>Videographer, Editor &amp; Photographer<br><small>1 year</small></div>
+</div>
 </div>
 </div>
 </section>
@@ -227,8 +240,8 @@ html.lock{overflow:hidden}
       <div class="tcard">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.8A8.5 8.5 0 1 1 21 11.5z"/><path d="M9.5 9.2c.2-.5.4-.5.7-.5h.6c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3-.1.5.4.8 1.2 1.6 2 2 .2.1.4 0 .5-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5v.6c0 .5-.4 1-.9 1.2-.8.3-2.5.3-4.6-1.3-2.1-1.6-3-3.6-3.1-4.5-.1-.6.1-1.2.4-1.6z"/></svg>
         <b>Whatsapp</b>
-        <span id="wa-label">Add your WhatsApp number</span>
-        <a id="wa-link" href="#cproj">Write me &rarr;</a>
+        <span id="wa-label">+91 90372 10503</span>
+        <a id="wa-link" href="https://wa.me/919037210503" target="_blank" rel="noopener">Write me &rarr;</a>
       </div>
     </div>
   </div>
